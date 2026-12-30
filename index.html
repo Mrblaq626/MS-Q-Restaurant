@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MS. Q Cafe &amp; Restaurant | Modern Ghanaian Dining in Tema</title>
+  <meta name="description"
+    content="MS. Q Cafe &amp; Restaurant — Modern Ghanaian dining, warm hospitality, and curated evening plates at Junction Arcade, Tema. Reserve your table today." />
+  <meta name="theme-color" content="#161514" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="MS. Q Cafe &amp; Restaurant — Junction Arcade, Tema" />
+  <meta property="og:description"
+    content="Modern Ghanaian cuisine crafted with local ingredients in an intimate evening setting. Reserve your table at Junction Arcade, Tema." />
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:image" content="assets/images/hero-storefront.jpg" />
+
+  <!-- Fonts: Editorial Serif + Clean Sans-Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "MS. Q Cafe & Restaurant",
+        "servesCuisine": "Modern Ghanaian",
+        "priceRange": "GH₵",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Junction Arcade",
+          "addressLocality": "Tema",
+          "addressCountry": "GH"
+        },
+        "telephone": "+233 54 396 0742",
+        "acceptsReservations": "True"
+      }
+    </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ====================================================================
+         Header & Navigation
+         ==================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="MS. Q Cafe & Restaurant Home">
+        <span class="brand__name">MS. Q</span>
+        <span class="brand__sub">Cafe &amp; Restaurant</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#story" class="nav-link">Our Story</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#visit" class="nav-link">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#reservations" class="btn btn--gold header-cta">Reserve a Table</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+            aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <button type="button" class="mobile-drawer__close" id="drawer-close" aria-label="Close navigation menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+        aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="#story" class="mobile-drawer__link">Our Story</a>
+      <a href="#menu" class="mobile-drawer__link">Menu</a>
+      <a href="#reviews" class="mobile-drawer__link">Customer Reviews</a>
+      <a href="#gallery" class="mobile-drawer__link">Gallery</a>
+      <a href="#visit" class="mobile-drawer__link">Visit Us</a>
+    </nav>
+    <a href="#reservations" class="btn btn--gold mobile-drawer__cta">Reserve a Table</a>
+  </div>
+
+  <main id="main-content">
+    <!-- ==================================================================
+           1. Hero Section
+           ================================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <img src="assets/images/hero-storefront.jpg"
+          alt="Evening exterior of MS. Q Cafe &amp; Restaurant at Junction Arcade, Tema with warm string lights and arched windows"
+          class="hero__img" fetchpriority="high" decoding="async" />
+        <div class="hero__scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__inner">
+          <span class="eyebrow">Junction Arcade &middot; Tema</span>
+          <h1 class="heading-xl hero__headline">Modern Ghanaian Dining, Warmly Served.</h1>
+          <p class="hero__sub">
+            Unhurried evenings, charcoal-fired classics, and refined local flavours in the heart
+            of Tema.
+          </p>
+          <div class="hero__actions">
+            <a href="#reservations" class="btn btn--gold">Reserve a Table</a>
+            <a href="#menu" class="btn btn--outline-light">Explore Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+           2. Our Story Section
+           ================================================================== -->
+    <section class="section section--cream" id="story">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <div class="story-media__frame">
+            <img src="assets/images/story-interior.jpg"
+              alt="Warm brick bar counter, chandelier lighting, and wooden dining table inside MS. Q Cafe &amp; Restaurant"
+              loading="lazy" decoding="async" />
+          </div>
+        </div>
+
+        <div class="story-body reveal">
+          <span class="eyebrow">Our Story</span>
+          <h2 class="heading-lg">Rooted in Ghanaian Tradition, Plated for Today.</h2>
+          <p>
+            At MS. Q Cafe &amp; Restaurant, every plate begins with familiar Ghanaian flavours—smoky
+            firewood jollof, hand-pounded spices, fresh coastal catch, and ripe plantain—treated
+            with quiet care and contemporary precision.
+          </p>
+          <p>
+            Whether you are stopping by for a quiet lunch, an evening date, or a celebratory
+            dinner with colleagues, our dining room is designed for unhurried conversation and
+            memorable food.
+          </p>
+
+          <div class="story-signature">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+           3. Menu Section (Populated from js/menu-data.js)
+           ================================================================== -->
+    <section class="section section--cream" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">The Menu</span>
+          <h2 class="heading-lg">Seasonal Courses</h2>
+          <p class="lead">
+            All prices are listed in Ghana Cedis (GH₵). Please inform your server of any
+            allergies or dietary preferences.
+          </p>
+        </div>
+
+        <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Menu Courses"></div>
+        <div id="menu-panel" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+           4. Customer Reviews Section
+           ================================================================== -->
+    <section class="section section--dark" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Customer Reviews</span>
+          <h2 class="heading-lg">Words From Our Guests</h2>
+          <p class="lead">
+            Reflections from evenings spent around our tables at Junction Arcade.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <blockquote class="review-card reveal">
+            <div class="review-card__top">
+              <span class="review-card__mark" aria-hidden="true">&ldquo;</span>
+              <span class="review-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <p class="review-card__quote">
+              I found MS.Q Café to be a surprisingly serene and refreshing environment. The
+              atmosphere is peaceful, comfortable and vibrant without being distracting. And the
+              food? Simply excellent! I&rsquo;d definitely recommend MS.Q for a quiet study date
+              or group discussions.
+            </p>
+            <footer class="review-card__footer">
+              <span class="review-card__author">Micatna</span>
+              <span class="review-card__meta">Google Review &middot; Food 5 &middot; Service 5 &middot; Atmosphere
+                5</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <div class="review-card__top">
+              <span class="review-card__mark" aria-hidden="true">&ldquo;</span>
+              <span class="review-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <p class="review-card__quote">
+              The place is aesthetically pleasing, customer service was top notch and the food was
+              very delicious&hellip; in all everything was just 10/10. We will surely come back.
+            </p>
+            <footer class="review-card__footer">
+              <span class="review-card__author">Beauty Frinjuah</span>
+              <span class="review-card__meta">Google Review &middot; 5.0</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <div class="review-card__top">
+              <span class="review-card__mark" aria-hidden="true">&ldquo;</span>
+              <span class="review-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <p class="review-card__quote">
+              Food, natural drink and hospitality by Samira and Matilda are on point, and words
+              will fail me to define them.
+            </p>
+            <footer class="review-card__footer">
+              <span class="review-card__author">Ama Boachie Danquah</span>
+              <span class="review-card__meta">Google Review &middot; 5.0</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+           5. Gallery Section
+           ================================================================== -->
+    <section class="section section--cream-alt" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Atmosphere &amp; Plates</span>
+          <h2 class="heading-lg">Inside MS. Q</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--wide reveal">
+            <div class="gallery-item__media">
+              <img src="assets/images/hero-storefront.jpg"
+                alt="MS. Q Cafe &amp; Restaurant illuminated facade at Junction Arcade, Tema" loading="lazy"
+                decoding="async" />
+            </div>
+          </figure>
+
+          <figure class="gallery-item gallery-item--tall reveal">
+            <div class="gallery-item__media">
+              <img src="assets/images/gallery-lounge.jpg"
+                alt="Guests relaxing with drinks in the warm bookshelf lounge at MS. Q Cafe &amp; Restaurant"
+                loading="lazy" decoding="async" />
+            </div>
+          </figure>
+
+          <figure class="gallery-item gallery-item--third reveal">
+            <div class="gallery-item__media">
+              <img src="assets/images/gallery-toast.jpg"
+                alt="Friends toasting drinks around a dining table at MS. Q Cafe &amp; Restaurant" loading="lazy"
+                decoding="async" />
+            </div>
+          </figure>
+
+          <figure class="gallery-item gallery-item--third reveal">
+            <div class="gallery-item__media">
+              <img src="assets/images/gallery-staircase.jpg"
+                alt="Warm brick staircase and indoor garden planter inside MS. Q Cafe &amp; Restaurant" loading="lazy"
+                decoding="async" />
+            </div>
+          </figure>
+
+          <figure class="gallery-item gallery-item--third reveal">
+            <div class="gallery-item__media">
+              <img src="assets/images/gallery-spread.jpg"
+                alt="Table spread of jollof rice, fried rice, noodles, salads, and drinks at MS. Q Cafe &amp; Restaurant"
+                loading="lazy" decoding="async" />
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+           6. Reservations Section
+           ================================================================== -->
+    <section class="section section--cream" id="reservations">
+      <div class="container reserve-grid">
+        <div class="reveal">
+          <span class="eyebrow">Reservations</span>
+          <h2 class="heading-lg">Reserve Your Table</h2>
+          <p class="lead">
+            Book your table in seconds. Your details are sent directly to our host team via
+            WhatsApp or email for prompt confirmation.
+          </p>
+
+          <ul class="reserve-highlights">
+            <li>
+              <span>Location</span>
+              <strong>Junction Arcade, Tema</strong>
+            </li>
+
+            <li>
+              <span>Group Dining</span>
+              <strong>Parties of 8+ welcome by request</strong>
+            </li>
+          </ul>
+        </div>
+
+        <form class="reserve-form reveal" id="reservation-form" novalidate>
+          <div class="form-grid">
+            <div class="form-grid form-grid--2">
+              <div class="form-field">
+                <label for="res-name">Full Name *</label>
+                <input type="text" id="res-name" name="name" placeholder="Kwame Mensah" required autocomplete="name" />
+              </div>
+
+              <div class="form-field">
+                <label for="res-phone">Phone / WhatsApp *</label>
+                <input type="tel" id="res-phone" name="phone" placeholder="+233 24 000 0000" required
+                  autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="form-grid form-grid--2">
+              <div class="form-field">
+                <label for="res-date">Date *</label>
+                <input type="date" id="res-date" name="date" required />
+              </div>
+
+              <div class="form-field">
+                <label for="res-time">Time *</label>
+                <select id="res-time" name="time" required>
+                  <option value="">Select time</option>
+                  <option value="12:30 PM">12:30 PM</option>
+                  <option value="1:30 PM">1:30 PM</option>
+                  <option value="3:00 PM">3:00 PM</option>
+                  <option value="6:00 PM">6:00 PM</option>
+                  <option value="7:00 PM">7:00 PM</option>
+                  <option value="7:30 PM">7:30 PM</option>
+                  <option value="8:00 PM">8:00 PM</option>
+                  <option value="8:30 PM">8:30 PM</option>
+                  <option value="9:00 PM">9:00 PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="res-guests">Number of Guests *</label>
+              <select id="res-guests" name="guests" required>
+                <option value="">Select party size</option>
+                <option value="1 Guest">1 Guest</option>
+                <option value="2 Guests">2 Guests</option>
+                <option value="3 Guests">3 Guests</option>
+                <option value="4 Guests">4 Guests</option>
+                <option value="5 Guests">5 Guests</option>
+                <option value="6 Guests">6 Guests</option>
+                <option value="7+ Guests (Group)">7+ Guests (Group)</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="res-notes">Special Requests (Optional)</label>
+              <textarea id="res-notes" name="notes" rows="3"
+                placeholder="Window table, anniversary, dietary notes, or high chair..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--gold">Send via WhatsApp</button>
+
+              </button>
+            </div>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+           7. Visit Us Section
+           ================================================================== -->
+    <section class="section section--dark" id="visit">
+      <div class="container visit-grid">
+        <div class="reveal">
+          <span class="eyebrow">Visit Us</span>
+          <h2 class="heading-lg">Junction Arcade, Tema</h2>
+          <p class="lead">
+            Join us for lunch, evening drinks, or dinner. Walk-ins are welcome, and reservations
+            are recommended for Friday and Saturday evenings.
+          </p>
+
+          <div class="visit-details">
+            <div class="visit-block">
+              <h3>Address</h3>
+              <p>
+                <a href="https://maps.app.goo.gl/1pNkNHKgwQwkK6rEA" target="_blank" rel="noopener noreferrer">
+                  MS. Q Cafe &amp; Restaurant, Junction Arcade, Tema, Ghana
+                </a>
+              </p>
+            </div>
+
+            <div class="visit-block">
+              <h3>Opening Hours</h3>
+              <p>[Mon – Sat: 9:30 AM – 9:00 PM]</p>
+              <p>[Sun: 12:00 PM – 7:00 PM]</p>
+            </div>
+
+            <div class="visit-block">
+              <h3>Contact</h3>
+              <p>
+                Phone / WhatsApp:
+                <a href="https://api.whatsapp.com/send/?phone=233543960742&text&type=phone_number&app_absent=0"
+                  target="_blank" rel="noopener noreferrer">0543960742</a>
+              </p>
+            </div>
+
+            <div class="visit-block">
+              <h3>Follow</h3>
+              <div class="social-links">
+                <a href="https://www.instagram.com/ms.q_cafe?igsh=NnJ6YjBvcDFqbHo1&utm_source=qr" target="_blank"
+                  rel="noopener noreferrer" aria-label="MS. Q Cafe & Restaurant on Instagram">
+                  Instagram (@ms.q_cafe)
+                </a>
+                <a href="https://www.tiktok.com/@ms.q.cafe" target="_blank" rel="noopener noreferrer"
+                  aria-label="MS. Q Cafe & Restaurant on TikTok">
+                  TikTok (@ms.q.cafe)
+                </a>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="map-frame">
+            <iframe title="Map showing MS. Q Cafe &amp; Restaurant at Junction Arcade, Tema"
+              src="https://www.google.com/maps?q=MS.%20Q%20Cafe%20%26%20Restaurant%20Junction%20Arcade%20Tema%20Ghana&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <p style="margin: 0.85rem 0 0;">
+            <a href="https://maps.app.goo.gl/1pNkNHKgwQwkK6rEA" target="_blank" rel="noopener noreferrer"
+              class="nav-link" style="color: var(--gold); opacity: 1;">
+              Open exact pin in Google Maps &rarr;
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="footer-year">2026</span> MS. Q Cafe &amp; Restaurant. All rights reserved.</span>
+      <span>Junction Arcade, Tema &middot; Ghana</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://api.whatsapp.com/send/?phone=233543960742&text&type=phone_number&app_absent=0" target="_blank"
+    rel="noopener noreferrer" class="whatsapp-float" id="floating-whatsapp"
+    aria-label="Chat with MS. Q Cafe & Restaurant on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.08c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.95-4.38-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.16.07.15.12.32.02.51-.09.19-.14.31-.29.48-.15.17-.3.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12.99 2.06 1.3 2.36 1.45.29.14.47.12.64-.07.17-.19.74-.86.94-1.16.19-.29.39-.24.66-.14.27.1 1.71.81 2 .95.29.15.49.22.56.34.07.12.07.69-.17 1.37z" />
+    </svg>
+    <span class="whatsapp-float__label">WhatsApp</span>
+  </a>
+
+  <script src="js/menu-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>
